@@ -1,7 +1,8 @@
 # Telegram Channel Forwarder
 
 Forwards eligible messages from a Telegram source channel to a target channel
-once a day at 08:00 in the `Africa/Addis_Ababa` timezone.
+once a day at 08:00 in the `Africa/Addis_Ababa` timezone, without showing the
+original sender attribution.
 
 ## Deploy on Koyeb
 

@@ -126,10 +126,10 @@ async def main():
         for msg in todays_messages:
 
             try:
-                # Forward original message, including supported media.
                 await client.forward_messages(
                     TARGET_CHANNEL,
-                    msg
+                    msg,
+                    drop_author=True,
                 )
 
                 posted_ids.add(msg.id)
