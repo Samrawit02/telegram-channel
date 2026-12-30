@@ -8,9 +8,12 @@ from datetime import datetime
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
+from dotenv import load_dotenv
 from telethon import TelegramClient
 from telethon.sessions import StringSession
 from telethon.tl.types import Message
+
+load_dotenv(Path(__file__).with_name(".env"))
 
 SOURCE_CHANNEL = os.getenv(
     "SOURCE_CHANNEL", "@HABESHALISTS"
