@@ -25,8 +25,8 @@ def run_daily_job():
 scheduler.add_job(
     run_daily_job,
     trigger="cron",
-    hour=8,
-    minute=0,
+    hour=11,
+    minute=22,
     id="telegram_daily_forward",
     max_instances=1,
     coalesce=True,
